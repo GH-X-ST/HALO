@@ -31,6 +31,7 @@ The concept also looks at **active flow control** for cruise efficiency, an **H-
   - [HER03 — Structural Design & CAD](#her03--structural-design--cad)
   - [HER04 — Systems & Propulsion](#her04--systems--propulsion)
   - [HER05 — Flight Mechanics, Performance & Control](#her05--flight-mechanics-performance--control)
+- [License](#license)
 
 ---
 
@@ -93,3 +94,11 @@ Mathematical model, trim, stability, control, and performance workflows.
 - **Dynamic Stability:** [Linearisation tools and stability analysis scripts](HER05/04%20-%20Dynamic%20Stability/)
 - **Control Systems:** [PID](HER05/05%20-%20Control%20Systems/01%20-%20PID/), [H-infinity](HER05/05%20-%20Control%20Systems/02%20-%20H-infinity/)
 - **Performance Analysis:** [Performance and power calculation scripts](HER05/06%20-%20Performance/)
+
+---
+
+## License
+
+The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) covers the materials Hanchen Li has the right to license in this group project, including code, papers, reports, drawings, CAD files, and other design assets.
+
+Other team members retain the rights to their contributions. Third-party materials, including reference reports, fonts, and plotting utilities, remain subject to their own terms. Separate license notices take precedence for the files they cover.
